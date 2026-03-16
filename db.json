@@ -1,0 +1,16 @@
+{
+ "perfil": {
+   "nome": "iasmim",        
+   "idade": 16
+},
+ "endereco": {
+   "rua": "rua A",
+   "bairro": "centro",
+   "cep": "83601970"
+ },
+ "escolaridade": {
+    "escola": "otalipio",
+    "curso": "DS",
+    "conclusao": "2026"
+    }
+}
